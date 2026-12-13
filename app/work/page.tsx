@@ -299,6 +299,27 @@ stepperB.run();
 
             <div className="flex flex-col gap-6">
             <ProjectCard
+              title="Low-Cost Argon Hall Effect Thruster"
+              date="Fall 2026"
+              description="Final project for ES55. Small satellites rarely fly propulsion because it costs too much, so I took the problem through the full design process: a causal loop systems map, 20 researched pain points, need screening, 112 generated ideas, concept screening and weighted scoring, and a proof-of-principle test plan. The winning concept is a 44 mm Hall thruster that runs on welding-grade argon at 250 V and about 175 W, targeting 5 mN of thrust. SmCo permanent magnets replace the coils so it needs only one main power supply, and every metal part can be made on a lathe. I did the CAD and the thruster sizing myself, correcting published numbers from past student builds along the way."
+              images={['/images/hall-thruster/cad-model.webp', '/images/hall-thruster/argon-cross-section.webp']}
+              imageAlt="Argon Hall effect thruster CAD model and cross-section"
+              links={[
+                {
+                  label: 'Read the Full Walkthrough',
+                  href: '/work/hall-thruster',
+                },
+              ]}
+              tags={[
+                'ES55',
+                'Electric Propulsion',
+                'Hall Thruster',
+                'Systems Thinking',
+                'Concept Selection',
+                'CAD',
+              ]}
+            />
+            <ProjectCard
               title="Competition Robot (Turf-Wars)"
               date="Fall 2024"
               description="This project was for ES51: Computer-Aided Machine Design, Harvard's gateway mechanical engineering course. In our class competition, Turf Wars, teams designed and built robots to collect ping pong balls and hockey pucks, climb ramps, and navigate under obstacles. My team's design featured a very low center of gravity and claw arm to contain the objects. I led our design process from initial prototyping to CAD in SolidWorks and helped machine key components in the shop. Our final build included 3D printed parts, laser cuts, CNC-milled silicone molds, and screwdriver motors — all while staying within strict size and weight limits. We made it to the podium and also took home the award for best video!"
