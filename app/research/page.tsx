@@ -17,7 +17,7 @@ export default function Research() {
         <div className="grid gap-6 md:grid-cols-2">
           <ProjectCard
             title="MIT Department of Aeronautics and Astronautics"
-            date="Sep 2025 – present"
+            date="Sep 2025 – Jan 2026"
             description="Conducting wind-tunnel experiments and aerodynamic analyses to optimize passive dust-mitigation in off-grid solar systems. Implementing API calls, completing the user registration system, and advancing the frontend for the Ashesi Solar Monitoring Network (ASMONET) to support expanded solar and weather data collection and analysis in Ghana."
             tags={['Aerodynamics', 'Wind Tunnel', 'Solar Systems', 'API Development', 'Frontend', 'PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript']}
           />
