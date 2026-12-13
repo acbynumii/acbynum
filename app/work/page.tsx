@@ -295,6 +295,7 @@ stepperB.run();
               />
 
               <FusionViewer />
+              <L1CertCard />
             </div>
 
             <div className="flex flex-col gap-6">
@@ -342,7 +343,6 @@ stepperB.run();
                 'Top 3 Finish',
               ]}
             />
-            <L1CertCard />
             </div>
             <ProjectCard
               title="Myoelectric Bionic Hand"
