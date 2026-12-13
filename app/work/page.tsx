@@ -295,9 +295,50 @@ stepperB.run();
               />
 
               <FusionViewer />
+              <ProjectCard
+                title="Myoelectric Bionic Hand"
+                date="Spring 2025"
+                description="For my final project in ES50: Introduction to Electrical Engineering, I built a bionic hand that responds to muscle signals from the forearm with a small team. Using surface EMG sensors, the hand could detect and interpret electrical activity from different muscle groups to control finger movement in real time. We edited an open source bionic hand project by Will Cogley, wired and programmed the signal processing system, and integrated the entire setup using a microcontroller. The project combined everything we learned in the class, from circuitry and signal filtering to embedded programming and physical prototyping, and gave me a hands-on intro to biomedical applications in engineering."
+                images={['/images/bionic-hand-1.JPEG', '/images/bionic-hand-2.JPEG']}
+                imageAlt="Myoelectric Bionic Hand Project"
+                imagePositions={['center 20%', 'center']}
+                links={[
+                  {
+                    label: 'Watch Video',
+                    href: 'https://www.youtube.com/watch?v=ILK5vl8Apew',
+                    external: true,
+                  },
+                ]}
+                tags={[
+                  'ES50',
+                  'EMG',
+                  'Arduino',
+                  'Biomedical Engineering',
+                  'Signal Processing',
+                ]}
+              />
             </div>
 
             <div className="flex flex-col gap-6">
+            <ProjectCard
+              title="Low-Cost Argon Hall Effect Thruster"
+              date="Fall 2026"
+              description="Final project for ES55. Small satellites rarely fly propulsion because it costs too much, so I took the problem through the full design process: a causal loop systems map, 20 researched pain points, need screening, 112 generated ideas, concept screening and weighted scoring, and a proof-of-principle test plan. The winning concept is a 44 mm Hall thruster that runs on welding-grade argon at 250 V and about 175 W, targeting 5 mN of thrust. SmCo permanent magnets replace the coils so it needs only one main power supply, and every metal part can be made on a lathe. I did the CAD and the thruster sizing myself, correcting published numbers from past student builds along the way."
+              links={[
+                {
+                  label: 'Read the Full Walkthrough',
+                  href: '/work/hall-thruster',
+                },
+              ]}
+              tags={[
+                'ES55',
+                'Electric Propulsion',
+                'Hall Thruster',
+                'Systems Thinking',
+                'Concept Selection',
+                'CAD',
+              ]}
+            />
             <ProjectCard
               title="Competition Robot (Turf-Wars)"
               date="Fall 2024"
@@ -323,28 +364,6 @@ stepperB.run();
             />
             <L1CertCard />
             </div>
-            <ProjectCard
-              title="Myoelectric Bionic Hand"
-              date="Spring 2025"
-              description="For my final project in ES50: Introduction to Electrical Engineering, I built a bionic hand that responds to muscle signals from the forearm with a small team. Using surface EMG sensors, the hand could detect and interpret electrical activity from different muscle groups to control finger movement in real time. We edited an open source bionic hand project by Will Cogley, wired and programmed the signal processing system, and integrated the entire setup using a microcontroller. The project combined everything we learned in the class, from circuitry and signal filtering to embedded programming and physical prototyping, and gave me a hands-on intro to biomedical applications in engineering."
-              images={['/images/bionic-hand-1.JPEG', '/images/bionic-hand-2.JPEG']}
-              imageAlt="Myoelectric Bionic Hand Project"
-              imagePositions={['center 20%', 'center']}
-              links={[
-                {
-                  label: 'Watch Video',
-                  href: 'https://www.youtube.com/watch?v=ILK5vl8Apew',
-                  external: true,
-                },
-              ]}
-              tags={[
-                'ES50',
-                'EMG',
-                'Arduino',
-                'Biomedical Engineering',
-                'Signal Processing',
-              ]}
-            />
           </div>
         </section>
 
